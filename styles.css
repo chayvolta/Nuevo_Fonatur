@@ -1,0 +1,235 @@
+:root {
+  --cream: #ebe4d6;
+  --green-deep: #0b4b45;
+  --green-dark: #0c5a52;
+  --green-mid: #1f675e;
+  --lime: #c9e870;
+  --rust: #b24f1d;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: #0b3b37;
+  color: #14322e;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--cream);
+}
+
+.hero {
+  min-height: 460px;
+  background: linear-gradient(rgba(8, 35, 33, 0.3), rgba(8, 35, 33, 0.3)),
+    url("https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1600&q=80")
+      center / cover;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.hero-overlay .brand-mark,
+.footer-content .brand-mark {
+  font-size: 3.2rem;
+  color: #d1b381;
+  line-height: 1;
+}
+
+.hero-overlay h1 {
+  margin: 0.6rem 0 0;
+  font-size: clamp(2.1rem, 6vw, 3.5rem);
+  font-weight: 700;
+}
+
+.paper-cut {
+  background: var(--cream);
+  padding: 3.2rem 2rem 3.7rem;
+  position: relative;
+}
+
+.paper-cut::before,
+.paper-cut::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 34px;
+  background: var(--cream);
+}
+
+.paper-cut::before {
+  top: -17px;
+  clip-path: polygon(0 100%, 10% 20%, 24% 100%, 38% 35%, 52% 100%, 68% 30%, 82% 100%, 100% 52%,
+      100% 100%);
+}
+
+.paper-cut::after {
+  bottom: -17px;
+  clip-path: polygon(0 0, 13% 70%, 27% 0, 41% 60%, 56% 0, 71% 68%, 84% 0, 100% 75%, 100% 0);
+}
+
+.intro-content {
+  max-width: 80%;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.56;
+  font-size: 1.05rem;
+}
+
+.grid-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.panel {
+  min-height: 250px;
+}
+
+.text {
+  padding: 2.2rem;
+  color: var(--white);
+  display: grid;
+  align-content: center;
+}
+
+.text h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.text p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.rust {
+  background: var(--rust);
+}
+
+.lime {
+  background: var(--lime);
+  color: #21564e;
+}
+
+.image {
+  background-position: center;
+  background-size: cover;
+}
+
+.aerial {
+  background-image: url("https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=80");
+}
+
+.artisan {
+  background-image: url("https://images.unsplash.com/photo-1532634896-26909d0d4b6b?auto=format&fit=crop&w=1200&q=80");
+}
+
+.full-image {
+  min-height: 220px;
+  background-size: cover;
+  background-position: center;
+}
+
+.coast {
+  background-image: url("https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=1400&q=80");
+}
+
+.investment {
+  background: var(--green-mid);
+  color: var(--white);
+  padding: 2.4rem 2rem;
+}
+
+.investment-copy {
+  max-width: 82%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.investment h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 0 0 0.8rem;
+}
+
+.investment p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.conch {
+  min-height: 320px;
+  background-image: url("https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=1200&q=80");
+}
+
+.site-footer {
+  background: radial-gradient(circle at 50% 45%, #0f5f55 0, #093f39 55%, #062a27 100%);
+  color: var(--white);
+  text-align: center;
+}
+
+.footer-wave {
+  height: 56px;
+  background: var(--green-deep);
+  clip-path: polygon(0 55%, 8% 35%, 18% 58%, 28% 37%, 39% 56%, 50% 35%, 61% 57%, 72% 39%, 84% 58%,
+      92% 37%, 100% 54%, 100% 100%, 0 100%);
+}
+
+.footer-content {
+  padding: 2.4rem 1rem;
+}
+
+.footer-content h3 {
+  font-size: 2.1rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  font-size: 0.8rem;
+  opacity: 0.92;
+}
+
+.socials span {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+}
+
+.gov-bar {
+  background: #1f6a5e;
+  padding: 1rem;
+  font-size: 1.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 680px) {
+  .grid-block {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-content,
+  .investment-copy {
+    max-width: 100%;
+  }
+
+  .panel {
+    min-height: 230px;
+  }
+
+  .hero {
+    min-height: 380px;
+  }
+}
