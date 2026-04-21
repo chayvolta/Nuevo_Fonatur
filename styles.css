@@ -1,13 +1,11 @@
 :root {
-  --bg: #f5f8f3;
-  --surface: #ffffff;
-  --text: #1f2a24;
-  --muted: #5a6a60;
-  --primary: #0a7f46;
-  --primary-strong: #056437;
-  --line: #dce6dd;
-  --radius: 18px;
-  --shadow: 0 20px 40px rgba(20, 44, 30, 0.08);
+  --cream: #ebe4d6;
+  --green-deep: #0b4b45;
+  --green-dark: #0c5a52;
+  --green-mid: #1f675e;
+  --lime: #c9e870;
+  --rust: #b24f1d;
+  --white: #ffffff;
 }
 
 * {
